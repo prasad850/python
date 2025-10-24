@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables (IMPORTANT: Never commit these!)
+.env
+.env.local
+.env.production
+
+# Uploads folder (user data)
+uploads/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+appp/.dart_tool/
+appp/.flutter-plugins
+appp/.flutter-plugins-dependencies
+appp/.packages
+appp/build/
+appp/ios/Flutter/flutter_export_environment.sh
+appp/ios/Pods/
+appp/ios/.symlinks/
+appp/android/.gradle/
+appp/android/captures/
+appp/android/local.properties
+appp/android/app/*.iml
+appp/android/.idea/
+appp/pubspec.lock
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
